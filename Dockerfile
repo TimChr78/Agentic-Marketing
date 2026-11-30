@@ -2,7 +2,7 @@
 # The base image is pinned by digest (the multi-arch index: linux/amd64 and linux/arm64), so a
 # rebuild of one commit gives the same runtime; bump it deliberately (Dependabot proposes them).
 # node:26-slim
-FROM node:26-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc AS base
+FROM node:26-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS base
 ENV PNPM_HOME=/pnpm PATH=/pnpm:$PATH NODE_ENV=production
 WORKDIR /app
 # pnpm (the version pinned in package.json) is part of the image, so a container never downloads it.
