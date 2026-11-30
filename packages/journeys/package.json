@@ -22,7 +22,7 @@
     "@agentic-marketing/segments": "workspace:*",
     "@agentic-marketing/telemetry": "workspace:*",
     "drizzle-orm": "0.45.4",
-    "jsonata": "2.2.2",
+    "jsonata": "2.3.0",
     "zod": "4.6.7"
   }
 }
