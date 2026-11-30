@@ -22,8 +22,8 @@
     "@agentic-marketing/secrets": "workspace:*",
     "@agentic-marketing/telemetry": "workspace:*",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.19",
-    "jsonata": "2.2.2",
+    "hono": "4.13.23",
+    "jsonata": "2.3.0",
     "zod": "4.6.7"
   }
 }

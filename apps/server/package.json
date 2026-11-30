@@ -42,9 +42,9 @@
     "@hono/zod-openapi": "1.6.3",
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/server": "2.4.0",
-    "ai": "7.0.178",
+    "ai": "7.0.183",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.19",
+    "hono": "4.13.23",
     "tsx": "4.23.15",
     "zod": "4.6.7"
   },
