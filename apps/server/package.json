@@ -39,12 +39,12 @@
     "@better-auth/mcp": "1.7.27",
     "@better-auth/oauth-provider": "1.7.27",
     "@hono/node-server": "2.1.11",
-    "@hono/zod-openapi": "1.6.3",
+    "@hono/zod-openapi": "1.6.4",
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/server": "2.4.0",
-    "ai": "7.0.178",
+    "ai": "7.1.0",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.19",
+    "hono": "4.13.23",
     "tsx": "4.23.15",
     "zod": "4.6.7"
   },
@@ -55,8 +55,8 @@
     "@types/smtp-server": "3.5.13",
     "happy-dom": "21.0.4",
     "http_ece": "1.2.1",
-    "jose": "6.2.18",
+    "jose": "6.2.19",
     "pg": "8.23.1",
-    "smtp-server": "3.21.7"
+    "smtp-server": "3.21.9"
   }
 }
