@@ -72,7 +72,7 @@ services:
       retries: 10
 
   clickhouse:
-    image: clickhouse/clickhouse-server:26.8.41.14@sha256:4fcc05a5642c52250ab57a184bc0523a00ba5dcd4e8b43a918e7477b844f1048
+    image: clickhouse/clickhouse-server:26.8.54.12@sha256:43b2eec275f1a83b035d6580b1d8174ab92ee12bb4169af465987adda2775dd7
     restart: unless-stopped
     environment:
       CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: 1  # row policies need it
