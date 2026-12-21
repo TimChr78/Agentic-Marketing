@@ -52,16 +52,16 @@
     }
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@babel/parser": "8.1.2",
-    "@biomejs/biome": "2.6.8",
-    "@playwright/test": "1.65.1",
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
-    "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
-    "tsx": "4.23.15",
-    "typescript": "^7.0.2",
-    "vitest": "5.1.1"
+    "@axe-core/playwright": "4.14.1",
+    "@babel/parser": "8.1.8",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.66.1",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "tsx": "4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "5.1.2"
   }
 }
