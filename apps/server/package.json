@@ -44,7 +44,7 @@
     "@modelcontextprotocol/server": "2.4.0",
     "ai": "7.0.178",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.19",
+    "hono": "4.13.26",
     "tsx": "4.23.15",
     "zod": "4.6.7"
   },
